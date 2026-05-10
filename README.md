@@ -101,7 +101,8 @@ Feel free to fork the repo and submit a pull request.
 ---
 
 ## 📬 Contact  
-📧 talhaahmadkhan@example.com  
+📧 ahmadkhantalha01@gmail.com
++923244721086
 
 ---
 
