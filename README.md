@@ -101,7 +101,7 @@ Feel free to fork the repo and submit a pull request.
 ---
 
 ## 📬 Contact  
-📧 ahmadkhantalha01@gmail.com
+📧 talhaahmad.sch@gmail.com
 +923244721086
 
 ---
